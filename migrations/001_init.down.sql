@@ -1,0 +1,6 @@
+-- migrations/001_init.down.sql
+DROP TABLE IF EXISTS execution_logs CASCADE;
+DROP TABLE IF EXISTS executions CASCADE;
+DROP TABLE IF EXISTS workflow_steps CASCADE;
+DROP TABLE IF EXISTS workflows CASCADE;
+DROP TABLE IF EXISTS users CASCADE;
